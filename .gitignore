@@ -37,3 +37,6 @@ temp/
 # Uploaded files (stored on VPS, not in repo)
 uploads/*
 !uploads/.gitkeep
+
+# Podklady pre referenciu na webshine.sk (lokalne, necommitovat)
+_referencia/
